@@ -1,0 +1,71 @@
+# Ambientes Virtuais 
+
+# Nunca envie sua pasta de ambiente virtual 
+
+venv/ 
+
+env/ 
+
+.venv/ 
+
+.env/ 
+
+  
+
+# Cache e arquivos compilados do Python 
+
+__pycache__/ 
+
+*.pyc 
+
+*.pyo 
+
+*.pyd 
+
+  
+
+# Arquivos de IDEs e Editores 
+
+.vscode/ 
+
+.idea/ 
+
+*.swp 
+
+  
+
+# Arquivos de Sistema Operacional 
+
+.DS_Store 
+
+Thumbs.db 
+
+  
+
+# Arquivos de dependências e instalação 
+
+*.egg-info/ 
+
+dist/ 
+
+build/ 
+
+  
+
+# Arquivos gerados pela execução do seu script 
+
+# ESSENCIAL: Evita enviar os resultados de suas consultas 
+
+*.csv 
+
+*.xlsx 
+
+*.log 
+
+  
+
+# Arquivos de variáveis de ambiente (MUITO IMPORTANTE PARA SEGURANÇA) 
+
+.env 
+
+.env.* 
